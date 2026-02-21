@@ -1,0 +1,20 @@
+ .logoo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .ico {
+        width: 100px;
+        height: 100px;
+    }
+    body{
+        background-image: url(./bg.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+    .loginbox:hover{
+        box-shadow: 10px 15px 40px #ffc002;
+        transition: 0.9s;
+    }
+   
